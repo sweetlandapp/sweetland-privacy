@@ -83,7 +83,7 @@
 <ul>
   <li><strong>Account and sign-in:</strong> you can play as a guest; an anonymous identifier specific to your device is created and is not linked to your personal details. Optionally you can create an account with an e-mail address and password to carry your progress across devices.</li>
   <li><strong>Profile and game data:</strong> the username and avatar you choose, your Elo rating, match history and leaderboard records.</li>
-  <li><strong>Device information:</strong> the device identifier used to authenticate guest accounts, app version and language setting.</li>
+  <li><strong>Device information:</strong> the device identifier used to authenticate guest accounts, app version and language setting. When you open the App it also sends your device brand and model, Android version, app version, the store it was installed from (Google Play or Huawei AppGallery) and the time you were last active; these are stored with your account on our server. They contain no name, e-mail, phone number or advertising ID.</li>
   <li><strong>Advertising:</strong> the App shows ads between and after your free daily matches. Our advertising partners (Unity Ads / ironSource – LevelPlay Mediation) may process your device's Advertising ID, device information and approximate location derived from your IP address. This data is collected by the advertising partner.</li>
   <li><strong>Purchases:</strong> if you buy in-app energy (match) packs, the transaction ID and product information are recorded to verify the purchase. Payment is processed entirely by Google Play.</li>
   <li><strong>Error reports:</strong> if the App hits an error or crashes, a technical report (error message and the lines of code involved, app version, device model and Android version) is sent to Sentry on servers in the European Union. It contains no name, e-mail, account, IP address, location or advertising ID, and is kept for at most 90 days. Error reports are on by default and can be turned off in <strong>Settings → Send error reports</strong>.</li>
@@ -96,7 +96,8 @@
   <li>to prevent abuse, cheating and fake accounts;</li>
   <li>to show ads and grant ad rewards (extra matches);</li>
   <li>to process and verify in-app purchases;</li>
-  <li>to find and fix bugs (error reports);</li>
+  <li>to find and fix bugs (error reports, and problems that only affect certain device models);</li>
+  <li>to see which accounts are active (last-active time);</li>
   <li>to comply with legal obligations.</li>
 </ul>
 <h3>Third-party services and sharing</h3>
@@ -114,7 +115,7 @@
 <h3>Storage and security</h3>
 <p>Data is transmitted encrypted (TLS/HTTPS) to servers operated by us and is kept only for as long as necessary. We take reasonable technical and organisational measures, but no method of transmission over the internet is 100% secure.</p>
 <h3>Deleting your account and data</h3>
-<p>You can delete your account instantly and permanently inside the App: open <strong>Profile</strong> from the main menu, tap the red <strong>Delete Account</strong> button at the bottom ("Delete Guest" for guest accounts) and complete the two confirmation steps. Your account, username, avatar, Elo rating, match history and leaderboard records are then permanently deleted from our servers; this cannot be undone, and deleted data is not kept beyond the routine backup cycle. If you cannot access the App, e-mail us with the same request. You may also ask us what data we hold about you or to correct inaccurate data.</p>
+<p>You can delete your account instantly and permanently inside the App: open <strong>Profile</strong> from the main menu, tap the red <strong>Delete Account</strong> button at the bottom ("Delete Guest" for guest accounts) and complete the two confirmation steps. Your account, username, avatar, Elo rating, match history, leaderboard records and the device information and last-active time stored with your account are then permanently deleted from our servers; this cannot be undone, and deleted data is not kept beyond the routine backup cycle. If you cannot access the App, e-mail us with the same request. You may also ask us what data we hold about you or to correct inaccurate data.</p>
 
 <h2 id="star-isles">Star Isles</h2>
 <p class="meta">Package: <code>com.sweetland.star_isles</code> · Contact: <a href="mailto:supportsweetland@gmail.com">supportsweetland@gmail.com</a></p>
@@ -220,7 +221,7 @@
 <ul>
   <li><strong>Hesap ve oturum açma:</strong> Uygulamayı misafir (anonim) olarak oynayabilirsiniz; bu durumda cihazınıza özgü anonim bir kimlik oluşturulur ve kişisel bilgilerinizle ilişkilendirilmez. Dilerseniz e-posta adresi ve şifre ile hesap oluşturup ilerlemenizi cihazlar arasında taşıyabilirsiniz.</li>
   <li><strong>Profil ve oyun içi veriler:</strong> seçtiğiniz kullanıcı adı ve avatar, Elo puanınız, maç geçmişiniz ve sıralama kayıtlarınız.</li>
-  <li><strong>Cihaz bilgileri:</strong> misafir hesap kimlik doğrulaması için kullanılan cihaz tanımlayıcısı, uygulama sürümü, dil ayarı.</li>
+  <li><strong>Cihaz bilgileri:</strong> misafir hesap kimlik doğrulaması için kullanılan cihaz tanımlayıcısı, uygulama sürümü, dil ayarı. Uygulamayı açtığınızda ayrıca cihazınızın markası ve modeli, Android sürümü, uygulama sürümü, kurulduğu mağaza (Google Play veya Huawei AppGallery) ve en son etkin olduğunuz zaman gönderilir; bunlar hesabınızla birlikte sunucumuzda saklanır. Bu bilgilerde ad, e-posta, telefon numarası ya da reklam kimliği bulunmaz.</li>
   <li><strong>Reklam bilgileri:</strong> Uygulama, ücretsiz günlük maç haklarınız arasında ve bittiğinde reklam gösterir. Reklam iş ortaklarımız (Unity Ads / ironSource – LevelPlay Mediation), cihazınızın Reklam Kimliğini, cihaz bilgilerini ve IP adresinden türetilen yaklaşık konumu işleyebilir. Bu veriler reklam iş ortağı tarafından toplanır.</li>
   <li><strong>Satın alma bilgileri:</strong> uygulama içi enerji (maç hakkı) paketleri satın alırsanız, satın almanın doğrulanması için işlem kimliği ve ürün bilgisi kaydedilir. Ödeme tümüyle Google Play tarafından işlenir.</li>
   <li><strong>Hata raporları:</strong> Uygulama hata verir ya da çökerse teknik bir rapor (hata iletisi ve ilgili kod satırları, uygulama sürümü, cihaz modeli ve Android sürümü) Avrupa Birliği'ndeki sunucularda Sentry'ye gönderilir. Raporda ad, e-posta, hesap, IP adresi, konum ya da reklam kimliği bulunmaz; en çok 90 gün saklanır. Hata raporu varsayılan olarak açıktır ve <strong>Ayarlar → Hata raporu gönder</strong>'den kapatılabilir.</li>
@@ -233,7 +234,8 @@
   <li>kötüye kullanımı, hileyi ve sahte hesapları önlemek;</li>
   <li>reklam göstermek ve reklam ödüllerini (ekstra maç hakkı) vermek;</li>
   <li>uygulama içi satın almaları işlemek ve doğrulamak;</li>
-  <li>hataları bulup düzeltmek (hata raporları);</li>
+  <li>hataları bulup düzeltmek (hata raporları ve yalnızca belirli cihaz modellerinde görülen sorunlar);</li>
+  <li>hangi hesapların etkin olduğunu görmek (son etkin olma zamanı);</li>
   <li>yasal yükümlülüklere uymak.</li>
 </ul>
 <h3>Üçüncü taraf hizmetler ve paylaşım</h3>
@@ -251,7 +253,7 @@
 <h3>Saklama ve güvenlik</h3>
 <p>Veriler, tarafımızca işletilen sunuculara şifrelenerek (TLS/HTTPS) iletilir ve yalnızca gerekli olduğu süre boyunca saklanır. Makul teknik ve idari önlemler alınır; ancak internet üzerinden hiçbir aktarım yöntemi %100 güvenli değildir.</p>
 <h3>Hesabınızı ve verilerinizi silme</h3>
-<p>Hesabınızı uygulama içinden anında ve kalıcı olarak silebilirsiniz: ana menüden <strong>Profil</strong> ekranını açın, en alttaki kırmızı <strong>Hesabı Sil</strong> (misafir hesaplarda "Misafiri Sil") butonuna dokunun ve iki onay adımını tamamlayın. Hesabınız, kullanıcı adınız, avatarınız, Elo puanınız, maç geçmişiniz ve sıralama kayıtlarınız sunucularımızdan kalıcı olarak silinir; bu işlem geri alınamaz ve silinen veriler rutin yedekleme döngüsü dışında saklanmaz. Uygulamaya erişiminiz yoksa aynı talebi e-posta ile iletebilirsiniz. Ayrıca hakkınızda hangi verilerin tutulduğunu öğrenmeyi veya yanlış verilerin düzeltilmesini talep edebilirsiniz.</p>
+<p>Hesabınızı uygulama içinden anında ve kalıcı olarak silebilirsiniz: ana menüden <strong>Profil</strong> ekranını açın, en alttaki kırmızı <strong>Hesabı Sil</strong> (misafir hesaplarda "Misafiri Sil") butonuna dokunun ve iki onay adımını tamamlayın. Hesabınız, kullanıcı adınız, avatarınız, Elo puanınız, maç geçmişiniz, sıralama kayıtlarınız ile hesabınızla saklanan cihaz bilgileri ve son etkin olma zamanı sunucularımızdan kalıcı olarak silinir; bu işlem geri alınamaz ve silinen veriler rutin yedekleme döngüsü dışında saklanmaz. Uygulamaya erişiminiz yoksa aynı talebi e-posta ile iletebilirsiniz. Ayrıca hakkınızda hangi verilerin tutulduğunu öğrenmeyi veya yanlış verilerin düzeltilmesini talep edebilirsiniz.</p>
 
 <h2 id="tr-star-isles">Star Isles</h2>
 <p class="meta">Paket: <code>com.sweetland.star_isles</code> · İletişim: <a href="mailto:supportsweetland@gmail.com">supportsweetland@gmail.com</a></p>
