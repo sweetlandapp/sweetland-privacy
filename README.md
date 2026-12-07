@@ -11,3 +11,4 @@ with the app's privacy tags, and a shared page listing other apps' data
 collection reads as a mismatch. Such apps get their own page in a folder:
 
 - `star-isles/` — Star Isles (source of truth: `star_isles/docs/privacy/index.html`)
+- `whichcelebrity/` — Which Celebrity? (source of truth: `whichcelebrity/docs/privacy/index.html` once copied there; edited here for now)
