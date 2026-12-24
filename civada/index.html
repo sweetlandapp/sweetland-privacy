@@ -37,6 +37,10 @@
     border: 1px solid var(--line); border-radius: 10px;
     padding: 16px 18px; margin: 0 0 8px; color: var(--text);
   }
+  .wide { overflow-x: auto; margin: 0 0 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--text); }
   .tr { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line); }
 </style>
 </head>
@@ -46,28 +50,87 @@
 <section id="en" lang="en">
   <header>
     <h1>Civada — Privacy Policy</h1>
-    <p class="sub">Last updated: 23 December 2026 · Developer: SweetLand · Package: com.sweetland.civada</p>
+    <p class="sub">Last updated: 24 December 2026 · Developer: SweetLand · Package: com.sweetland.civada</p>
     <p class="langs">English · <a href="#tr">Türkçe</a></p>
   </header>
 
   <p class="lead">
-    Civada (Civada: Screw Puzzle) is a single-player puzzle game that plays offline. It needs no account.
-    The only thing you give us is a message that you choose to write to us from inside the game. Apart
-    from that, it only reads a small file to learn whether a newer version is out. This policy covers Civada as distributed on Google Play and, where available, Huawei
-    AppGallery and the Apple App Store.
+    Civada (Civada: Screw Puzzle) is a single-player puzzle game that you can play offline and without an
+    account. Your progress stays on your phone. Data leaves it in five cases: ads, which open only when you
+    ask for one; purchases, which your app store handles; a message you choose to write to us; a technical
+    report if an error happens; and a check for a newer version. This policy covers Civada on Google Play
+    and Huawei AppGallery.
   </p>
 
   <h2>1. What stays on your device</h2>
   <ul>
-    <li><strong>Progress:</strong> levels, stars, coins, helpers and tutorial steps.</li>
-    <li><strong>Settings:</strong> sound, vibration and language.</li>
+    <li><strong>Progress:</strong> levels, stars, coins, tutorial steps, daily puzzles, master jobs and the moves in an unfinished level.</li>
+    <li><strong>Settings:</strong> sound, music, vibration, language, large text, high contrast and your answer about ads.</li>
+    <li><strong>Purchases:</strong> the tools you have, whether you own "No ads", and the codes of your last 60 orders, so that one order is not given twice.</li>
+    <li><strong>Rating window:</strong> how often the game was opened and when the store's rating window was last asked for.</li>
   </ul>
   <p>
-    Uninstalling the game or clearing its data in your device settings removes this data. If your
-    phone's own backup feature is on, it may include it in your backup; we have no access to it.
+    We do not receive any of this. Uninstalling the game or clearing its data in your device settings
+    removes it. If your phone's own backup is on, a copy may be in your backup; we have no access to it.
   </p>
 
-  <h2>2. Messages you send us ("Write to us")</h2>
+  <h2>2. Ads</h2>
+  <p>
+    An ad opens only when you tap a button that offers a reward for it (such as "Double coins"). There are no
+    banners and no ads that open by themselves. The ads come from Unity (Unity LevelPlay and Unity Ads).
+    When Unity's ad software runs, Unity may collect:
+  </p>
+  <ul>
+    <li>the advertising ID of your phone and other device or app identifiers;</li>
+    <li>your IP address and the approximate location that follows from it;</li>
+    <li>details of the device and the app: model, system version, language, diagnostics;</li>
+    <li>what you do with an ad, and when and how long the app is used;</li>
+    <li>purchases made in the app.</li>
+  </ul>
+  <p>
+    Unity uses this to choose, show and measure ads, to prevent fraud and to run its service, and may share it
+    with its advertising partners. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a> explains this, how long Unity keeps the
+    data and how to send Unity a request. We do not send Unity your name, e-mail address, messages or
+    progress.
+  </p>
+  <p><strong>Your choice:</strong></p>
+  <ul>
+    <li>
+      <strong>European Economic Area, United Kingdom and Switzerland:</strong> the ad software does not start
+      until you tap "Allow". If you tap "Do not allow", there are no ads and nothing goes to Unity. The rest of
+      the game stays the same.
+    </li>
+    <li>
+      <strong>Elsewhere:</strong> the ad software starts when the game opens, and ads may be chosen by your
+      interests. If you tap "Do not allow", you can still watch ads for rewards, but they are not chosen by
+      your interests. In some US states, choosing ads by interests counts as "sharing" or "selling" data;
+      "Do not allow" is how you opt out of that.
+    </li>
+    <li>
+      You can change your answer at any time in Settings &gt; "Ad choices". If you withdraw it in the first group
+      of countries, no more ads are loaded, and the ad software does not start the next time you open the game.
+    </li>
+    <li>
+      You can reset or delete the advertising ID in your phone's settings. If you own "No ads", the ad software
+      no longer starts when you open the game.
+    </li>
+  </ul>
+  <p>
+    To know which rule applies, the game looks at the country of your SIM card and mobile network, the time zone
+    and, if those are missing, the region setting of your phone. This happens on the phone and is not sent
+    anywhere. If in doubt, the game asks.
+  </p>
+
+  <h2>3. Purchases</h2>
+  <p>
+    You can buy tools and "No ads". Payment is handled entirely by your app store (Google Play or Huawei
+    AppGallery); we never see your card, name, address or store account. The store tells the game which product
+    was bought, its price and an order code. The game checks them on your phone and does not send them to us or
+    to our error reports. "No ads" returns with the same store account; bought tools are kept only on your
+    phone. For a refund or your order history, use your app store.
+  </p>
+
+  <h2>4. Messages you send us ("Write to us")</h2>
   <p>Nothing is sent until you tap "Send". The message then contains:</p>
   <ul>
     <li>the text you wrote and the kind you chose (suggestion, complaint, new feature or bug);</li>
@@ -78,10 +141,10 @@
   </ul>
   <p>
     No name, account or device identifier is added. The message goes over an encrypted (HTTPS)
-    connection to SweetLand's own server, hosted in Germany by a cloud hosting provider. As with any
-    internet connection, the server sees your IP address; it is used only in memory to limit abuse and
-    is neither stored nor logged. We use the message only to reply to you and to improve the game. We do
-    not sell or share it. It is deleted after 12 months at the latest, or earlier if you ask.
+    connection to SweetLand's own server in Germany, hosted by Oracle. As with any internet connection, the
+    server sees your IP address; it is used only in memory to limit abuse and is neither stored nor logged.
+    We use the message only to reply to you and to improve the game. We do not sell or share it. It is
+    deleted after 12 months at the latest, or earlier if you ask.
   </p>
   <p>
     If sending fails, you can choose "Send by e-mail". This opens your e-mail app with your text, the
@@ -90,83 +153,174 @@
     and our address are copied to your device's clipboard.
   </p>
 
-  <h2>3. New version check and links</h2>
+  <h2>5. Error reports</h2>
+  <p>
+    If an error happens in the game, a report is sent automatically so that we can fix it. We use
+    <a href="https://sentry.io/privacy/">Sentry</a> (Functional Software, Inc.), which processes the reports for us; they are stored in
+    Germany. A report contains:
+  </p>
+  <ul>
+    <li>the error itself and the part of the game's code where it happened;</li>
+    <li>the version of the game, the page that was open and the level number;</li>
+    <li>technical details of the device: model, processor, graphics chip, memory, Android version,
+      language and region setting.</li>
+  </ul>
+  <p>
+    It contains no name, e-mail address, account, device or installation identifier, no screenshot, no order
+    code and nothing you have written to us. As with any internet connection, Sentry's server sees your IP
+    address; the game does not put it into the report. If you are offline, the report waits on your device and
+    is sent later. We use the reports only to find and fix errors, never for advertising or for following
+    players. Sentry deletes them after 90 days at the latest.
+  </p>
+
+  <h2>6. New version check, links and ratings</h2>
   <p>
     When the game starts it reads one small public file from GitHub (raw.githubusercontent.com) to learn
     whether a newer version is out. The request carries no identifier, no progress and nothing you have
     entered. As with any download, GitHub sees your IP address and the usual technical details of the
-    request (such as the software making it) and handles them under the
-    <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub
-    General Privacy Statement</a>. We receive none of it. Offline, nothing happens and the game works as
-    usual.
+    request and handles them under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. We receive none of it.
   </p>
   <p>
-    "Privacy policy" in Settings opens this page in your browser, and "Update" in the new-version window
+    "Privacy policy" in the game opens this page in your browser, and "Update" in the new-version window
     opens the game's page in your app store. Both happen only when you tap them.
   </p>
-
-  <h2>4. What this version does not include</h2>
   <p>
-    No account or sign-in, no ads, no in-app purchases, no analytics and no crash reporting tools. If
-    this changes, this page is updated before that version is released.
+    After some levels, your app store may show its own rating window. What you enter there goes to the store,
+    not to the game; the game does not learn whether or how you rated it. Ratings in the store are public.
   </p>
 
-  <h2>5. Permissions</h2>
+  <h2>7. What the game does not do</h2>
   <p>
-    Internet access (to send your message and to check for a new version) and vibration. The game asks for no runtime permission
-    such as camera, microphone, location, contacts or storage.
+    There is no account or sign-in to SweetLand and no analytics tool of ours that follows how you play. We
+    do not sell your data for money; what Unity receives for ads is described in section 2. The game never asks for your camera, microphone, precise location, contacts, photos or files.
   </p>
 
-  <h2>6. App stores</h2>
+  <h2>8. Permissions</h2>
   <p>
-    Google Play, Huawei AppGallery and the Apple App Store may collect install, crash and device
-    information under their own privacy policies.
+    The game shows no permission request. In the store you may see these: internet and network state; vibration;
+    purchases; advertising ID and Android's ad services; and running short background work, starting it after a
+    restart and keeping the phone awake for it, which come with the ad software.
   </p>
 
-  <h2>7. Children</h2>
+  <h2>9. Who receives data</h2>
+  <div class="wide"><table>
+    <tr><th>Who</th><th>What for</th><th>Where</th></tr>
+    <tr><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Technologies</a></td><td>Ads (section 2). Decides on its own how it uses the data</td><td>United States and other countries; see its policy</td></tr>
+    <tr><td><a href="https://policies.google.com/privacy">Google Play</a> or <a href="https://consumer.huawei.com/en/privacy/privacy-policy/">Huawei AppGallery</a></td><td>Install, purchases, ratings. Under their own policies</td><td>See their policies</td></tr>
+    <tr><td><a href="https://sentry.io/privacy/">Sentry</a></td><td>Error reports (section 5), only on our behalf</td><td>Stored in Germany; the company is in the United States</td></tr>
+    <tr><td>Oracle</td><td>Hosts the server for your messages (section 4), only on our behalf</td><td>Germany</td></tr>
+    <tr><td><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></td><td>Hosts the version file and this page (section 6)</td><td>United States and other countries; see its policy</td></tr>
+  </table></div>
+
+  <h2>10. Children</h2>
   <p>
     Civada is not directed at children under 13, and we do not knowingly collect personal information
     from them. If you believe a child has sent us personal details, write to us and we will delete them.
   </p>
 
-  <h2 id="rights">8. Your rights and data requests</h2>
+  <h2>11. Your rights and data requests</h2>
   <p>
-    You can ask to see or delete a message you sent. Write from the e-mail address you gave in the
-    message, or tell us roughly when you sent it and what it said. Data on your device you can delete
-    yourself by clearing the game's data or uninstalling it.
+    We process your messages and error reports because we have a legitimate interest in answering you and in
+    keeping the game working, and purchases in order to give you what you bought. In the European Economic Area,
+    the United Kingdom and Switzerland, ads depend on your consent, which you can withdraw at any time.
+  </p>
+  <p>
+    You can ask to see, correct or delete a message you sent, or object to its use. Write to <a href="mailto:supportsweetland@gmail.com">supportsweetland@gmail.com</a> from the e-mail
+    address you gave in the message, or tell us roughly when you sent it and what it said. Error reports do not say
+    whose they are, so we cannot look up yours; they are deleted by themselves. Data on your device you can
+    delete yourself by clearing the game's data or uninstalling it. For data collected by Unity or your app
+    store, write to them; if you need help, write to us. You may also complain to the data protection authority of
+    your country.
   </p>
 
-  <h2>9. Changes and contact</h2>
+  <h2>12. Changes and contact</h2>
   <p>
-    Changes appear on this page with a new date. Contact: <a href="mailto:supportsweetland@gmail.com">supportsweetland@gmail.com</a>
+    If what the game does with data changes, this page changes before that version is released, with a new date.
+    The data controller is SweetLand (Önder Ada). Contact: <a href="mailto:supportsweetland@gmail.com">supportsweetland@gmail.com</a>
   </p>
 </section>
 
-<section id="tr" lang="tr" class="tr">
+<section class="tr" id="tr" lang="tr">
   <header>
     <h1>Civada — Gizlilik Politikası</h1>
-    <p class="sub">Son güncelleme: 23 Aralık 2026 · Geliştirici: SweetLand · Paket: com.sweetland.civada</p>
+    <p class="sub">Son güncelleme: 24 Aralık 2026 · Geliştirici: SweetLand · Paket: com.sweetland.civada</p>
     <p class="langs"><a href="#en">English</a> · Türkçe</p>
   </header>
 
   <p class="lead">
-    Civada (Civada: Vida Sökme), internetsiz oynanan tek kişilik bir bulmaca oyunudur. Hesap
-    gerektirmez. Bize verdiğin tek şey, oyunun içinden yazmayı seçtiğin mesajdır. Bunun dışında yalnız
-    yeni sürüm çıkıp çıkmadığını öğrenmek için küçük bir dosya okur. Bu politika Civada'nın Google Play'de ve sunulduğu yerlerde Huawei AppGallery ile Apple
-    App Store'da dağıtılan sürümü için geçerlidir.
+    Civada (Civada: Vida Sökme), internetsiz ve hesap açmadan oynayabildiğin tek kişilik bir bulmaca oyunudur.
+    İlerlemen telefonunda kalır. Telefonundan veri şu beş durumda çıkar: yalnız sen isteyince açılan reklamlar,
+    uygulama mağazanın yürüttüğü satın almalar, bize yazmayı seçtiğin mesaj, bir hata olursa giden teknik rapor
+    ve yeni sürüm denetimi. Bu politika Civada'nın Google Play ve Huawei AppGallery'deki sürümü için geçerlidir.
   </p>
 
   <h2>1. Cihazında kalanlar</h2>
   <ul>
-    <li><strong>İlerleme:</strong> seviyeler, yıldızlar, jetonlar, yardımcılar ve öğretici adımları.</li>
-    <li><strong>Ayarlar:</strong> ses, titreşim ve dil.</li>
+    <li><strong>İlerleme:</strong> seviyeler, yıldızlar, jetonlar, öğretici adımları, günlük bulmacalar, usta işleri ve yarım kalan seviyedeki hamleler.</li>
+    <li><strong>Ayarlar:</strong> ses, müzik, titreşim, dil, büyük yazı, yüksek karşıtlık ve reklam konusundaki cevabın.</li>
+    <li><strong>Satın almalar:</strong> elindeki araçlar, "Reklamsız" ürününün sende olup olmadığı ve aynı sipariş iki kez verilmesin diye son 60 siparişinin kodu.</li>
+    <li><strong>Puan penceresi:</strong> oyunun kaç kez açıldığı ve mağazanın puan penceresinin en son ne zaman istendiği.</li>
   </ul>
   <p>
-    Oyunu kaldırmak ya da cihaz ayarlarından verisini silmek bu veriyi siler. Telefonunun kendi
-    yedekleme özelliği açıksa bunu yedeğine ekleyebilir; o yedeğe bizim erişimimiz yoktur.
+    Bunların hiçbiri bize ulaşmaz. Oyunu kaldırmak ya da cihaz ayarlarından verisini silmek bunları siler.
+    Telefonunun kendi yedeklemesi açıksa yedeğinde bir kopya bulunabilir; o yedeğe bizim erişimimiz yoktur.
   </p>
 
-  <h2>2. Bize gönderdiğin mesajlar ("Bize yaz")</h2>
+  <h2>2. Reklamlar</h2>
+  <p>
+    Reklam yalnız, karşılığında ödül sunan bir düğmeye ("Jeton 2 kat" gibi) dokununca açılır. Şerit reklam ya da
+    kendiliğinden açılan reklam yoktur. Reklamları Unity (Unity LevelPlay ve Unity Ads) gösterir. Unity'nin
+    reklam yazılımı çalışırken Unity şunları toplayabilir:
+  </p>
+  <ul>
+    <li>telefonunun reklam kimliği ile cihaza ya da uygulamaya ait öbür kimlikler;</li>
+    <li>IP adresin ve ondan çıkan yaklaşık konum;</li>
+    <li>cihaz ve uygulama bilgileri: model, sistem sürümü, dil, teşhis bilgileri;</li>
+    <li>bir reklamla ne yaptığın, uygulamanın ne zaman ve ne kadar kullanıldığı;</li>
+    <li>uygulamada yapılan satın almalar.</li>
+  </ul>
+  <p>
+    Unity bunları reklam seçmek, göstermek ve ölçmek, sahteciliği önlemek ve hizmetini yürütmek için kullanır;
+    reklam ortaklarıyla paylaşabilir. Bunu, verileri ne kadar sakladığını ve Unity'ye nasıl talep
+    gönderileceğini <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity'nin gizlilik politikası</a> açıklar. Unity'ye adını, e-posta adresini,
+    mesajlarını ya da ilerlemeni göndermeyiz.
+  </p>
+  <p><strong>Seçim senin:</strong></p>
+  <ul>
+    <li>
+      <strong>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre:</strong> "İzin ver"e dokunmadan reklam yazılımı
+      başlamaz. "İzin verme"ye dokunursan reklam olmaz ve Unity'ye hiçbir şey gitmez. Oyunun geri kalanı aynen sürer.
+    </li>
+    <li>
+      <strong>Başka yerlerde (Türkiye dahil):</strong> reklam yazılımı oyun açılınca başlar ve reklamlar ilgi
+      alanlarına göre seçilebilir. "İzin verme"ye dokunursan yine reklam izleyip ödül alabilirsin, ama reklamlar
+      ilgi alanlarına göre seçilmez.
+    </li>
+    <li>
+      Cevabını istediğin zaman Ayarlar &gt; "Reklam izni" sayfasından değiştirebilirsin. İlk gruptaki ülkelerde iznini
+      geri alırsan yeni reklam yüklenmez, oyunu bir sonraki açışında da reklam yazılımı başlamaz.
+    </li>
+    <li>
+      Reklam kimliğini telefonunun ayarlarından sıfırlayabilir ya da silebilirsin. "Reklamsız" sendeyse oyunu
+      açtığında reklam yazılımı artık başlamaz.
+    </li>
+  </ul>
+  <p>
+    Hangi kuralın geçerli olduğunu bilmek için oyun SIM kartının ve mobil şebekenin ülkesine, saat dilimine ve
+    bunlar yoksa telefonunun bölge ayarına bakar. Bu, telefonun içinde olur; hiçbir yere gönderilmez. Oyun emin
+    olamazsa sorar.
+  </p>
+
+  <h2>3. Satın almalar</h2>
+  <p>
+    Araç paketleri ve "Reklamsız" satın alabilirsin. Ödemeyi tümüyle uygulama mağazan (Google Play ya da Huawei
+    AppGallery) yürütür; kartını, adını, adresini ve mağaza hesabını hiç görmeyiz. Mağaza oyuna hangi ürünün
+    alındığını, fiyatını ve bir sipariş kodu bildirir. Oyun bunları telefonunda denetler; bize ya da hata
+    raporlarımıza göndermez. "Reklamsız" aynı mağaza hesabıyla geri gelir; satın alınan araçlar yalnız
+    telefonunda durur. İade ve sipariş geçmişi için uygulama mağazanı kullan.
+  </p>
+
+  <h2>4. Bize gönderdiğin mesajlar ("Bize yaz")</h2>
   <p>"Gönder"e dokunmadan hiçbir şey gitmez. Dokunduğunda mesajla birlikte şunlar gider:</p>
   <ul>
     <li>yazdığın metin ve seçtiğin tür (öneri, şikâyet, yeni özellik ya da hata);</li>
@@ -176,12 +330,11 @@
       deneme sürümünden gelip gelmediğini gösteren bir işaret.</li>
   </ul>
   <p>
-    Ad, hesap ya da cihaz kimliği eklenmez. Mesaj şifreli (HTTPS) bağlantıyla SweetLand'in kendi
-    sunucusuna gider; sunucu Almanya'da bir bulut barındırma sağlayıcısındadır. Her internet
-    bağlantısında olduğu gibi sunucu IP adresini görür; bu adres yalnız kötüye kullanımı sınırlamak
-    için bellekte kullanılır, saklanmaz ve günlüğe yazılmaz. Mesajı yalnız sana yanıt vermek ve oyunu
-    geliştirmek için kullanırız. Satmayız, paylaşmayız. En geç 12 ay sonra silinir; istersen daha erken
-    sileriz.
+    Ad, hesap ya da cihaz kimliği eklenmez. Mesaj şifreli (HTTPS) bağlantıyla SweetLand'in Almanya'daki, Oracle'ın
+    barındırdığı kendi sunucusuna gider. Her internet bağlantısında olduğu gibi sunucu IP adresini görür; bu
+    adres yalnız kötüye kullanımı sınırlamak için bellekte kullanılır, saklanmaz ve günlüğe yazılmaz. Mesajı
+    yalnız sana yanıt vermek ve oyunu geliştirmek için kullanırız. Satmayız, paylaşmayız. En geç 12 ay sonra
+    silinir; istersen daha erken sileriz.
   </p>
   <p>
     Gönderim başarısız olursa "E-postayla gönder" yolunu seçebilirsin. Bu, e-posta uygulamanı metnin,
@@ -190,56 +343,90 @@
     cihazının panosuna kopyalanır.
   </p>
 
-  <h2>3. Yeni sürüm denetimi ve bağlantılar</h2>
+  <h2>5. Hata raporları</h2>
+  <p>
+    Oyunda bir hata olursa düzeltebilmemiz için kendiliğinden bir rapor gönderilir. Raporları bizim
+    adımıza <a href="https://sentry.io/privacy/">Sentry</a> (Functional Software, Inc.) işler; raporlar Almanya'da saklanır. Raporda şunlar bulunur:
+  </p>
+  <ul>
+    <li>hatanın kendisi ve oyun kodunun hangi bölümünde olduğu;</li>
+    <li>oyunun sürümü, o sırada açık olan sayfa ve seviye numarası;</li>
+    <li>cihazın teknik bilgileri: model, işlemci, grafik yongası, bellek, Android sürümü, dil ve bölge ayarı.</li>
+  </ul>
+  <p>
+    Raporda ad, e-posta adresi, hesap, cihaz ya da kurulum kimliği, ekran görüntüsü, sipariş kodu ve bize
+    yazdığın hiçbir şey bulunmaz. Her internet bağlantısında olduğu gibi Sentry'nin sunucusu IP adresini görür;
+    oyun bu adresi rapora yazmaz. İnternet yoksa rapor cihazında bekler, sonra gönderilir. Raporları
+    yalnız hataları bulup düzeltmek için kullanırız; reklam ya da oyuncu takibi için kullanmayız. Sentry
+    raporları en geç 90 gün sonra siler.
+  </p>
+
+  <h2>6. Yeni sürüm denetimi, bağlantılar ve puan</h2>
   <p>
     Oyun açılırken yeni bir sürüm çıkıp çıkmadığını öğrenmek için GitHub'dan
     (raw.githubusercontent.com) herkese açık küçük bir dosya okur. İstek hiçbir kimlik, ilerleme bilgisi
     ya da senin yazdığın bir şey taşımaz. Her indirmede olduğu gibi GitHub IP adresini ve isteğin olağan
-    teknik bilgilerini (isteği yapan yazılım gibi) görür ve bunları
-    <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub
-    Genel Gizlilik Bildirimi</a>'ne göre işler. Bunların hiçbiri bize ulaşmaz. İnternet yoksa hiçbir şey
-    olmaz, oyun her zamanki gibi çalışır.
+    teknik bilgilerini görür ve bunları <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Genel Gizlilik Bildirimi</a>'ne göre işler. Bunların
+    hiçbiri bize ulaşmaz.
   </p>
   <p>
-    Ayarlar'daki "Gizlilik politikası" bu sayfayı tarayıcında, yeni sürüm penceresindeki "Güncelle" ise
+    Oyundaki "Gizlilik politikası" bu sayfayı tarayıcında, yeni sürüm penceresindeki "Güncelle" ise
     oyunun mağaza sayfasını açar. İkisi de yalnız dokunduğunda olur.
   </p>
-
-  <h2>4. Bu sürümde olmayanlar</h2>
   <p>
-    Hesap ya da giriş, reklam, uygulama içi satın alma, analitik ve çökme raporlama aracı yoktur. Bu
-    değişirse, o sürüm yayınlanmadan önce bu sayfa güncellenir.
+    Bazı seviyelerden sonra uygulama mağazan kendi puan penceresini gösterebilir. Oraya yazdıkların mağazaya
+    gider, oyuna değil; oyun puan verip vermediğini ve ne verdiğini öğrenmez. Mağazadaki puan ve yorumlar
+    herkese açıktır.
   </p>
 
-  <h2>5. İzinler</h2>
+  <h2>7. Oyunun yapmadıkları</h2>
   <p>
-    İnternet erişimi (mesajını göndermek ve yeni sürümü denetlemek için) ve titreşim. Oyun kamera, mikrofon, konum, rehber
-    ya da depolama gibi sorulan hiçbir izin istemez.
+    SweetLand hesabı ya da girişi yoktur; nasıl oynadığını izleyen bir analiz aracımız da yoktur. Verini
+    para karşılığı satmayız; reklam için Unity'ye ne gittiği 2. bölümde yazar. Oyun kamera, mikrofon, kesin konum, rehber, fotoğraf ya da dosyalarına erişim istemez.
   </p>
 
-  <h2>6. Uygulama mağazaları</h2>
+  <h2>8. İzinler</h2>
   <p>
-    Google Play, Huawei AppGallery ve Apple App Store, kurulum, çökme ve cihaz bilgilerini kendi
-    gizlilik politikalarına göre toplayabilir.
+    Oyun hiçbir izin penceresi göstermez. Mağazada şunları görebilirsin: internet ve ağ durumu; titreşim; satın
+    alma; reklam kimliği ve Android'in reklam hizmetleri; bir de reklam yazılımıyla gelen, kısa süreli arka plan işi
+    çalıştırma, bunu telefon yeniden açılınca başlatma ve bu sırada telefonu uyanık tutma.
   </p>
 
-  <h2>7. Çocuklar</h2>
+  <h2>9. Veriyi kim alır?</h2>
+  <div class="wide"><table>
+    <tr><th>Kim</th><th>Ne için</th><th>Nerede</th></tr>
+    <tr><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Technologies</a></td><td>Reklam (2. bölüm). Veriyi nasıl kullanacağına kendisi karar verir</td><td>ABD ve başka ülkeler; politikasına bak</td></tr>
+    <tr><td><a href="https://policies.google.com/privacy">Google Play</a> ya da <a href="https://consumer.huawei.com/en/privacy/privacy-policy/">Huawei AppGallery</a></td><td>Kurulum, satın alma, puan. Kendi politikalarına göre</td><td>Politikalarına bak</td></tr>
+    <tr><td><a href="https://sentry.io/privacy/">Sentry</a></td><td>Hata raporları (5. bölüm), yalnız bizim adımıza</td><td>Almanya'da saklanır; şirket ABD'dedir</td></tr>
+    <tr><td>Oracle</td><td>Mesajlarının sunucusunu barındırır (4. bölüm), yalnız bizim adımıza</td><td>Almanya</td></tr>
+    <tr><td><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></td><td>Sürüm dosyasını ve bu sayfayı barındırır (6. bölüm)</td><td>ABD ve başka ülkeler; politikasına bak</td></tr>
+  </table></div>
+
+  <h2>10. Çocuklar</h2>
   <p>
     Civada 13 yaşın altındaki çocuklara yönelik değildir ve onlardan bilerek kişisel bilgi toplamayız.
     Bir çocuğun bize kişisel bilgi gönderdiğini düşünüyorsan bize yaz, sileriz.
   </p>
 
-  <h2>8. Hakların ve veri talepleri</h2>
+  <h2>11. Hakların ve veri talepleri</h2>
   <p>
-    Gönderdiğin bir mesajı görmeyi ya da silinmesini isteyebilirsin. Mesajda verdiğin e-posta
-    adresinden yaz ya da yaklaşık ne zaman gönderdiğini ve ne yazdığını belirt. Cihazındaki veriyi oyun
-    verisini silerek ya da oyunu kaldırarak kendin silebilirsin.
+    Mesajlarını ve hata raporlarını, sana yanıt vermekte ve oyunu çalışır tutmakta meşru menfaatimiz olduğu için;
+    satın almaları, aldığın ürünü sana vermek için işleriz. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de
+    reklam açık rızana bağlıdır; rızanı istediğin zaman geri alabilirsin.
+  </p>
+  <p>
+    Gönderdiğin bir mesajı görmeyi, düzeltilmesini ya da silinmesini isteyebilir, kullanılmasına itiraz edebilirsin.
+    Mesajda verdiğin e-posta adresinden <a href="mailto:supportsweetland@gmail.com">supportsweetland@gmail.com</a> adresine yaz ya da yaklaşık ne zaman gönderdiğini ve ne yazdığını belirt.
+    Hata raporları kime ait olduğunu söylemediği için sana ait olanı bulamayız; kendiliğinden silinirler. Cihazındaki
+    veriyi oyun verisini silerek ya da oyunu kaldırarak kendin silebilirsin. Unity'nin ya da uygulama mağazanın
+    topladığı veri için onlara başvur; yardım gerekirse bize yaz. Ülkendeki veri koruma kurumuna da (Türkiye'de
+    Kişisel Verileri Koruma Kurumu) şikâyette bulunabilirsin.
   </p>
 
-  <h2>9. Değişiklikler ve iletişim</h2>
+  <h2>12. Değişiklikler ve iletişim</h2>
   <p>
-    Değişiklikler yeni tarihle bu sayfada yayınlanır. İletişim:
-    <a href="mailto:supportsweetland@gmail.com">supportsweetland@gmail.com</a>
+    Oyunun veriyle ne yaptığı değişirse bu sayfa, o sürüm yayınlanmadan önce yeni tarihle değişir.
+    Veri sorumlusu: SweetLand (Önder Ada). İletişim: <a href="mailto:supportsweetland@gmail.com">supportsweetland@gmail.com</a>
   </p>
 </section>
 
